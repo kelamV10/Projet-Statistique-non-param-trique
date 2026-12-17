@@ -84,10 +84,6 @@ Effet de $\kappa$ sur l'erreur obtenue (rapport à l'erreur oracle minimale, 100
 
 Une pénalité trop faible ($\kappa < 2$) choisit des dimensions trop grandes, une pénalité trop forte des dimensions trop petites. $\kappa = 2$, la valeur suggérée par la théorie, est parmi les meilleurs choix sur les deux modèles.
 
-## Ce qui n'est pas traité
-
-- L'estimateur de $r = f/S$ déduit de $\hat\psi_D$ et sa comparaison avec le cas sans censure.
-- L'estimateur direct de $r$ par minimisation d'un contraste des moindres carrés.
 
 ## Lancer le notebook
 
